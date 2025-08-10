@@ -3,11 +3,16 @@
 ## 1. Project Information
 This is a console-based **Online Shopping Application** built with **Java** and **JDBC**. It simulates an e-commerce environment where admins can manage products and customers can browse products, add to cart, and place orders. The system connects to a MySQL database for persistent storage.
 
+**Objective:**  
+Design and implement the system using Java that demonstrates Object-Oriented Programming (OOP) concepts, including **inheritance**, **polymorphism**, and **collections**. The application features a menu-driven console interface for both customers and admins, sharing a common service layer to ensure data consistency across operations.
+
 **Features:**
-- Admin login to manage product catalog.
+- Admin login to manage product catalog (add, update, remove products).
 - Customer registration and login.
 - View products, add to cart, place orders.
 - View order history.
+- Update order statuses: "Completed," "Delivered," or "Cancelled".
+- Real-time stock adjustments and order management.
 - Database integration via JDBC.
 
 **Technologies Used:**
@@ -15,6 +20,58 @@ This is a console-based **Online Shopping Application** built with **Java** and 
 - JDBC (Java Database Connectivity)
 - MySQL
 - Console-based UI
+
+---
+
+## 2. Entities and Attributes
+
+### 1. Product
+**Attributes:**
+- productId: Unique identifier for the product.
+- name: Name of the product.
+- price: Price of the product.
+- stockQuantity: Available stock quantity of the product.
+**Relationships:**
+- Many-to-Many with Order.
+- Many-to-Many with ShoppingCart.
+
+### 2. User (Base Class)
+**Attributes:**
+- userId: Unique identifier for the user.
+- username: Username of the user.
+- email: Email address of the user.
+**Relationships:**
+- Inherited by Customer and Admin.
+
+### 3. Customer (Inherits from User)
+**Attributes:**
+- address: Address of the customer.
+- shoppingCart: The customer's shopping cart.
+- orders: List of orders placed by the customer.
+**Relationships:**
+- One-to-One with ShoppingCart.
+- One-to-Many with Order.
+
+### 4. Admin (Inherits from User)
+**Relationships:**
+- Manages multiple Products.
+
+### 5. Order
+**Attributes:**
+- orderId: Unique identifier for the order.
+- customer: The customer who placed the order.
+- products: List of ProductQuantityPair.
+- status: Status of the order.
+**Relationships:**
+- Many-to-One with Customer.
+- Many-to-Many with Product.
+
+### 6. ShoppingCart
+**Attributes:**
+- items: Map of Product to quantity.
+**Relationships:**
+- Many-to-One with Customer.
+- Many-to-Many with Product.
 
 ---
 
