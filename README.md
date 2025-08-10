@@ -75,7 +75,7 @@ Design and implement the system using Java that demonstrates Object-Oriented Pro
 
 ---
 
-## 2. File Descriptions
+## 3. File Descriptions
 
 **Package: `com.tns.onlineshopping.application`**
 - `OnlineShopping.java` → Main class with `main()` method. Displays menus and controls the application flow.
@@ -100,7 +100,7 @@ Design and implement the system using Java that demonstrates Object-Oriented Pro
 
 ---
 
-## 3. How to Run the Code
+## 4. How to Run the Code
 
 ### Prerequisites
 1. Install **Java JDK 8+**
@@ -123,7 +123,7 @@ Design and implement the system using Java that demonstrates Object-Oriented Pro
 
 ---
 
-## 4. Suggestions
+## 5. Suggestions
 - Convert to a **Maven project** for easier dependency management.
 - Add **exception handling** for more robust user input.
 - Extend features with product search, payment simulation, and discount codes.
