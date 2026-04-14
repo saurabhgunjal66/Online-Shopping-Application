@@ -1,4 +1,4 @@
-# S_Mart - Online Shopping Application
+# S_Mart
 
 ## 1. Project Information
 This is a console-based **Online Shopping Application** built with **Java** and **JDBC**. It simulates an e-commerce environment where admins can manage products and customers can browse products, add to cart, and place orders. The system connects to a MySQL database for persistent storage.
